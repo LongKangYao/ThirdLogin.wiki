@@ -11,7 +11,8 @@
 ### 3.在Appdelegate中加入以下demo
 
 <code>
-   [ShareSDK registerApp:@"8f0a05e74b10"
+
+    [ShareSDK registerApp:@"8f0a05e74b10"
           activePlatforms:@[@(SSDKPlatformTypeSinaWeibo),@(SSDKPlatformTypeWechat),@(SSDKPlatformTypeQQ),]
                  onImport:nil
           onConfiguration:^(SSDKPlatformType platformType, NSMutableDictionary *appInfo) {
@@ -40,7 +41,7 @@
                   default:
                       break;
               }
-              
-          }];
+    }];
+
 
 </code>

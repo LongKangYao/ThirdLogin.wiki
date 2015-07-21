@@ -9,7 +9,7 @@
      JavaScriptCore.framework  
     */  
 ### 3.在Appdelegate中加入以下demo
-    <code>
+    
     [ShareSDK registerApp:@"8f0a05e74b10"
           activePlatforms:@[@(SSDKPlatformTypeSinaWeibo),@(SSDKPlatformTypeWechat),@(SSDKPlatformTypeQQ),]
                  onImport:nil
@@ -40,4 +40,4 @@
                       break;
               }
     }];
-    </code>
+    

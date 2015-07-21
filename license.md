@@ -1,6 +1,6 @@
-#第三方登录 , 首先去mob官网下载简约版的SDK#
-1.导入相对应的库 /
-<code>
+#一 .第三方登录 , 首先去mob官网下载简约版的SDK#
+###1.导入相对应的库 /
+(`
     /**
      导入库
      libicucore.dylib
@@ -8,4 +8,4 @@
      libstdc++.dylib
      JavaScriptCore.framework
     */
-<code>
+)

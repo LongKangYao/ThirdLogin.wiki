@@ -1,0 +1,11 @@
+#第三方登录 , 首先去mob官网下载简约版的SDK#
+1.导入相对应的库
+<code>
+    /**
+     导入库
+     libicucore.dylib
+     libz1.2.5.dylib
+     libstdc++.dylib
+     JavaScriptCore.framework
+    */
+<code>
